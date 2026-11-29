@@ -37,6 +37,7 @@
 * [Custom Excel number format](https://www.ablebits.com/office-addins-blog/custom-excel-number-format/) - ablebits.com
 * [Excel video training](https://support.microsoft.com/en-us/office/excel-video-training-9bc05390-e94c-46af-a5b3-d7c22f6990bb) 🌟
 * [Import and analyze data](https://support.microsoft.com/en-us/office/import-and-analyze-data-ccd3c4a6-272f-4c97-afbb-d3f27407fcde#ID0EBBD=Import_data) 🌟
+* [Excel formula guides with live sheets](https://formulastreak.com/guides) - Free guides from SUM to XLOOKUP and LAMBDA; every example is a working sheet you can edit - formulastreak
 
 -----
 
@@ -55,6 +56,7 @@
 * [Excel functions (by category)](https://support.office.com/en-us/article/excel-functions-by-category-5f91f4e9-7b42-46d2-9bd1-63f26a86c0eb)
 * [Excel Function List](https://exceljet.net/excel-functions) - exceljet.net
 * [Announcing LAMBDA: Turn Excel formulas into custom functions](https://techcommunity.microsoft.com/t5/excel-blog/announcing-lambda-turn-excel-formulas-into-custom-functions/ba-p/1925546)
+* [Excel error decoder](https://formulastreak.com/tools/excel-error-decoder) - What #N/A, #VALUE!, #REF!, #SPILL! and 8 other errors mean, ranked causes with fixed formulas, and how Google Sheets differs - formulastreak
 
 ## PivotTable
 * [Create a PivotTable to analyze worksheet data](https://support.microsoft.com/en-us/office/create-a-pivottable-to-analyze-worksheet-data-a9a84538-bfe9-40a9-a8e9-f99134456576) ⭐
