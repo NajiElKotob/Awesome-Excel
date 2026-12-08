@@ -165,6 +165,8 @@ Power View is an interactive data exploration, visualization, and presentation e
 * [Excel Templates](https://www.excel-skills.com/excel_business_templates.php?sesreq=5769990201912112228&ctime=1576165811) - Excel-Skills.com
 * [How to Insert a Symbol in Excel](https://www.vertex42.com/blog/help/excel-help/using-unicode-character-symbols-in-excel.html)
    * [Huge List of Unicode Symbols](https://www.vertex42.com/ExcelTips/unicode-symbols.html)
+* [TableCrisp](https://tablecrisp.com/html-to-excel) - Free local browser HTML/Markdown/CSV-to-Excel (.xlsx) converter and [MIT fixture suite](https://github.com/pavelbelov92/tablecrisp-table-fixtures) with automatic @ Text protection against 7.20E+18 and leading-zero loss.
+
 
 ### Performance
 * [Improving calculation performance](https://docs.microsoft.com/en-us/office/vba/excel/concepts/excel-performance/excel-improving-calculation-performance)
