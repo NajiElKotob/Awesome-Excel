@@ -55,6 +55,7 @@
 * [Excel functions (by category)](https://support.office.com/en-us/article/excel-functions-by-category-5f91f4e9-7b42-46d2-9bd1-63f26a86c0eb)
 * [Excel Function List](https://exceljet.net/excel-functions) - exceljet.net
 * [Announcing LAMBDA: Turn Excel formulas into custom functions](https://techcommunity.microsoft.com/t5/excel-blog/announcing-lambda-turn-excel-formulas-into-custom-functions/ba-p/1925546)
+* [DeskCheatSheet](https://deskcheatsheet.com/) - Free copy-ready Excel cheat sheets (XLOOKUP, INDEX/MATCH, SUMIFS, dynamic arrays); no sign-up.
 
 ## PivotTable
 * [Create a PivotTable to analyze worksheet data](https://support.microsoft.com/en-us/office/create-a-pivottable-to-analyze-worksheet-data-a9a84538-bfe9-40a9-a8e9-f99134456576) ⭐
